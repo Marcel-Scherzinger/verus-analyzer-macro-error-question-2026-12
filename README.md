@@ -1,3 +1,5 @@
+Minimal failing example for verus-analyzer-question.
+
 The example-shells with the used versions can be run directly using
 
 ```
